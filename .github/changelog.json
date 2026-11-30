@@ -1,6 +1,7 @@
 {
-  "commit": "a8417e863f1456852fb33a0e250c3851e72ffcdc",
+  "commit": "9ab2cfe415e1dcdc667fcd322e9b83903a37cc94",
   "entries": [
+    {"date":"2026-11-30","commit":"9ab2cfe","pr":594,"id":"ping-vpn","name":"Ping VPN","added":true},
     {"date":"2026-11-30","commit":"a8417e8","pr":593,"id":"premium-vpn","name":"Premium VPN","added":true},
     {"date":"2026-11-30","commit":"eb0a546","pr":592,"id":"eeagle-vpn","name":"eEagle VPN","added":true},
     {"date":"2026-11-27","commit":"f5beb03","pr":582,"id":"nthlink","name":"nthLink","changes":[{"key":"security.kill_switch"}]},
