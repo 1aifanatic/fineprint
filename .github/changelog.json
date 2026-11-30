@@ -1,6 +1,7 @@
 {
-  "commit": "8ba48664ad4f3aabd73d7e231aebbff2dfe46326",
+  "commit": "eb0a546d7b1ef9a64732ad309de7376a886483cd",
   "entries": [
+    {"date":"2026-11-30","commit":"eb0a546","pr":592,"id":"eeagle-vpn","name":"eEagle VPN","added":true},
     {"date":"2026-11-27","commit":"f5beb03","pr":582,"id":"nthlink","name":"nthLink","changes":[{"key":"security.kill_switch"}]},
     {"date":"2026-11-27","commit":"a692bc5","pr":581,"id":"defyx-vpn","name":"Defyx VPN","changes":[{"key":"security.kill_switch","from":"Unknown","to":"In the app only","grade":"ok"}]},
     {"date":"2026-11-27","commit":"2d39317","pr":580,"id":"vp-net","name":"VP.NET","changes":[{"key":"features.split_tunnel","from":"Unknown","to":"Yes"}]},
