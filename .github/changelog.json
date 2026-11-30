@@ -1,6 +1,8 @@
 {
-  "commit": "c7112fd19c025776dd9a296d5c1344e13f35021e",
+  "commit": "9094de056edb30913a7ab2122073cdbcb0376e42",
   "entries": [
+    {"date":"2026-11-30","commit":"9094de0","pr":606,"id":"pc-matic-vpn","name":"PC Matic VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
+    {"date":"2026-11-30","commit":"9094de0","pr":606,"id":"seed4-me","name":"Seed4.Me","checked":true},
     {"date":"2026-11-30","commit":"c7112fd","pr":605,"id":"hello-vpn","name":"Hello VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-11-30","commit":"c7112fd","pr":605,"id":"potatovpn","name":"PotatoVPN","checked":true},
     {"date":"2026-11-30","commit":"c7112fd","pr":605,"id":"skyvpn","name":"SkyVPN","checked":true},
