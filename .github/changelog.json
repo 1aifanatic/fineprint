@@ -1,6 +1,13 @@
 {
-  "commit": "9ab2cfe415e1dcdc667fcd322e9b83903a37cc94",
+  "commit": "5c28da2b9929356fb32de2dfba9461bcaa4003c1",
   "entries": [
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"betternet","name":"Betternet","changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"hotspot-shield","name":"Hotspot Shield","changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"ovpn","name":"OVPN","changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"totalav-vpn","name":"TotalAV VPN","changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"touch-vpn","name":"Touch VPN","checked":true,"changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"ultravpn","name":"UltraVPN","changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
+    {"date":"2026-11-30","commit":"5c28da2","pr":595,"id":"vpn-360","name":"VPN 360","changes":[{"key":"identity.sister_brands","added":["VeePee VPN"]}]},
     {"date":"2026-11-30","commit":"9ab2cfe","pr":594,"id":"ping-vpn","name":"Ping VPN","added":true},
     {"date":"2026-11-30","commit":"a8417e8","pr":593,"id":"premium-vpn","name":"Premium VPN","added":true},
     {"date":"2026-11-30","commit":"eb0a546","pr":592,"id":"eeagle-vpn","name":"eEagle VPN","added":true},
