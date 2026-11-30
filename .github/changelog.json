@@ -1,6 +1,7 @@
 {
-  "commit": "9094de056edb30913a7ab2122073cdbcb0376e42",
+  "commit": "1e56407514e2fc00d41435656cb6bdc6c318010d",
   "entries": [
+    {"date":"2026-11-30","commit":"1e56407","pr":607,"id":"hoxx-vpn","name":"Hoxx VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-11-30","commit":"9094de0","pr":606,"id":"pc-matic-vpn","name":"PC Matic VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-11-30","commit":"9094de0","pr":606,"id":"seed4-me","name":"Seed4.Me","checked":true},
     {"date":"2026-11-30","commit":"c7112fd","pr":605,"id":"hello-vpn","name":"Hello VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
