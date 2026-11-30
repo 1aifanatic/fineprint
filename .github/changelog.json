@@ -1,6 +1,7 @@
 {
-  "commit": "566c5dbf2bfffbe4ca0b9bdcf703643d0e8df70d",
+  "commit": "8c25df3bc868d1279442bc3bb5b3f15daab15de3",
   "entries": [
+    {"date":"2026-11-30","commit":"8c25df3","pr":603,"id":"itop-vpn","name":"iTop VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.founded"},{"key":"jurisdiction.entities"},{"key":"account.personal_data","grade":"good"},{"key":"features.connections","grade":"good"},{"key":"clients.telemetry"},{"key":"pricing.refund_days","grade":"good"},{"key":"ethics.misleading_claims","grade":"bad"}]},
     {"date":"2026-11-30","commit":"566c5db","pr":602,"id":"vpn-super","name":"VPN Super","checked":true,"changes":[{"key":"infra.virtual_locations"},{"key":"infra.servers","from":"4160","to":"2503"},{"key":"infra.countries","from":"52","to":"62"}]},
     {"date":"2026-11-30","commit":"72297a8","pr":601,"id":"ufo-vpn","name":"UFO VPN","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"logging.traffic"},{"key":"logging.timestamps","grade":"bad"},{"key":"logging.source_ip"},{"key":"transparency.incidents","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"}]},
     {"date":"2026-11-30","commit":"638f618","pr":600,"id":"webroot-secure-vpn","name":"Webroot Secure VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"},{"key":"pricing.best"},{"key":"pricing.renewal_increase","grade":"bad"}]},
