@@ -1,6 +1,8 @@
 {
-  "commit": "b54af1c0b452d90a1a0426ed0efb7484e1650715",
+  "commit": "5f5ac1f380e286f4bd31a455a1a0826c2678aaa1",
   "entries": [
+    {"date":"2026-12-01","commit":"7cc388a","pr":611,"id":"cool-vpn-pro","name":"Cool VPN Pro","checked":true,"changes":[{"key":"security.protocols","grade":"good"},{"key":"security.kill_switch"},{"key":"features.obfuscation","grade":"good"},{"key":"clients.trackers","from":"14","to":"17 (tested)","grade":"bad"},{"key":"pricing.best","from":"US$2.42/mo","to":"US$2.41/mo"},{"key":"pricing.free_tier"},{"key":"ethics.misleading_claims","grade":"bad"}]},
+    {"date":"2026-12-01","commit":"f9ae7e4","pr":610,"id":"btguard","name":"BTGuard","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-01","commit":"b54af1c","pr":609,"id":"1clickvpn","name":"1ClickVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.owner"},{"key":"jurisdiction.hq"},{"key":"logging.traffic","grade":"bad"},{"key":"logging.timestamps","grade":"bad"},{"key":"logging.bandwidth","grade":"good"},{"key":"logging.source_ip","grade":"bad"},{"key":"account.email","grade":"bad"},{"key":"account.payment","grade":"bad"},{"key":"clients.platforms"},{"key":"clients.open_source","grade":"bad"},{"key":"pricing.renewal_increase","grade":"good"},{"key":"pricing.refund_days","grade":"bad"}]},
     {"date":"2026-11-30","commit":"aab6dd9","pr":608,"id":"easy-hide-ip","name":"Easy Hide IP","checked":true,"changes":[{"key":"infra.servers"},{"key":"infra.countries","from":"27","to":"29"}]},
     {"date":"2026-11-30","commit":"1e56407","pr":607,"id":"hoxx-vpn","name":"Hoxx VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
