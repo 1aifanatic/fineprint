@@ -1,6 +1,7 @@
 {
-  "commit": "aab6dd962b7b259a5033f82509966f57c7025785",
+  "commit": "b54af1c0b452d90a1a0426ed0efb7484e1650715",
   "entries": [
+    {"date":"2026-12-01","commit":"b54af1c","pr":609,"id":"1clickvpn","name":"1ClickVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.owner"},{"key":"jurisdiction.hq"},{"key":"logging.traffic","grade":"bad"},{"key":"logging.timestamps","grade":"bad"},{"key":"logging.bandwidth","grade":"good"},{"key":"logging.source_ip","grade":"bad"},{"key":"account.email","grade":"bad"},{"key":"account.payment","grade":"bad"},{"key":"clients.platforms"},{"key":"clients.open_source","grade":"bad"},{"key":"pricing.renewal_increase","grade":"good"},{"key":"pricing.refund_days","grade":"bad"}]},
     {"date":"2026-11-30","commit":"aab6dd9","pr":608,"id":"easy-hide-ip","name":"Easy Hide IP","checked":true,"changes":[{"key":"infra.servers"},{"key":"infra.countries","from":"27","to":"29"}]},
     {"date":"2026-11-30","commit":"1e56407","pr":607,"id":"hoxx-vpn","name":"Hoxx VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-11-30","commit":"9094de0","pr":606,"id":"pc-matic-vpn","name":"PC Matic VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
