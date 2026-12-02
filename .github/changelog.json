@@ -1,6 +1,9 @@
 {
-  "commit": "c8301041c660af03d22d8d3ba37d96800868849d",
+  "commit": "fe367bffab4014a1fcc3a862abb36963674c6d65",
   "entries": [
+    {"date":"2026-12-02","commit":"4a1355a","pr":667,"id":"vpn-cat","name":"VPN cat","checked":true},
+    {"date":"2026-12-02","commit":"a4fcb71","pr":666,"id":"free-vpn-ltd","name":"Free VPN LTD","checked":true},
+    {"date":"2026-12-02","commit":"dd348a2","pr":665,"id":"vsem-vpn","name":"Vsem VPN","checked":true},
     {"date":"2026-12-02","commit":"c830104","pr":664,"id":"f-secure-vpn","name":"F-Secure VPN","checked":true},
     {"date":"2026-12-02","commit":"0d555d0","pr":663,"id":"eset-vpn","name":"ESET VPN","checked":true},
     {"date":"2026-12-02","commit":"b29e659","pr":662,"id":"fusvob-vpn","name":"Fusvob VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
