@@ -1,6 +1,7 @@
 {
-  "commit": "2baeec5e3f4c80449b54e0dd0aed3b13a6aed7e5",
+  "commit": "8b70733eb906761126c67d2ca444506bec21c8e8",
   "entries": [
+    {"date":"2026-12-02","commit":"8b70733","pr":619,"id":"octohide-vpn","name":"Octohide VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"2baeec5","pr":618,"id":"now-vpn","name":"Now VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"ee295dd","pr":617,"id":"ninja-vpn","name":"Ninja VPN","checked":true,"changes":[{"key":"security.protocols","grade":"good"},{"key":"security.kill_switch","from":"Unknown","to":"In the app only (claimed)","grade":"ok"},{"key":"infra.servers","from":"Unknown","to":"500 (claimed)"},{"key":"features.connections","from":"Unknown","to":"Unlimited","grade":"good"},{"key":"features.multihop","from":"Unknown","to":"No","grade":"ok"},{"key":"clients.platforms"},{"key":"pricing.refund_days"},{"key":"ethics.misleading_claims","grade":"bad"}]},
     {"date":"2026-12-02","commit":"9925403","pr":616,"id":"mena-vpn","name":"MenaVPN","checked":true,"changes":[{"key":"identity.website"},{"key":"identity.founded"},{"key":"features.connections","grade":"ok"},{"key":"clients.platforms"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"}]},
