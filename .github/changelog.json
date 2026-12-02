@@ -1,6 +1,7 @@
 {
-  "commit": "047b0c8db0c83a66c6ccb02917f1f1b8451fe712",
+  "commit": "2bb7638a3e64def4fccbe4ccd767eb87844162dc",
   "entries": [
+    {"date":"2026-12-02","commit":"2bb7638","pr":669,"id":"ipvanish","name":"IPVanish","checked":true,"changes":[{"key":"infra.servers","from":"3400","to":"3650"}]},
     {"date":"2026-12-02","commit":"047b0c8","pr":668,"id":"proton-vpn","name":"Proton VPN","checked":true,"changes":[{"key":"infra.servers","from":"21,722","to":"22,300"},{"key":"clients.trackers","from":"1","to":"1 (tested)","grade":"bad"}]},
     {"date":"2026-12-02","commit":"4a1355a","pr":667,"id":"vpn-cat","name":"VPN cat","checked":true},
     {"date":"2026-12-02","commit":"a4fcb71","pr":666,"id":"free-vpn-ltd","name":"Free VPN LTD","checked":true},
