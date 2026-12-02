@@ -1,6 +1,7 @@
 {
-  "commit": "245b2dbfd192fb3cb661f7e251092eda0f1d0775",
+  "commit": "223698233a8f1a13539a1c6a94533db7f35ab74e",
   "entries": [
+    {"date":"2026-12-02","commit":"2236982","pr":640,"id":"yoga-vpn","name":"Yoga VPN","checked":true,"changes":[{"key":"identity.team","grade":"bad"},{"key":"identity.sister_brands"},{"key":"clients.platforms"}]},
     {"date":"2026-12-02","commit":"245b2db","pr":639,"id":"supervpn","name":"SuperVPN","checked":true},
     {"date":"2026-12-02","commit":"cb4bdec","pr":638,"id":"solo-vpn","name":"SOLO VPN","checked":true},
     {"date":"2026-12-02","commit":"96941cc","pr":637,"id":"hide-all-ip","name":"Hide ALL IP","checked":true},
