@@ -1,6 +1,7 @@
 {
-  "commit": "5be256002cd8d96973f408afe455410e1fc4e74d",
+  "commit": "96941cc6499ea11d898722be7b7d62f404b2fbb4",
   "entries": [
+    {"date":"2026-12-02","commit":"96941cc","pr":637,"id":"hide-all-ip","name":"Hide ALL IP","checked":true},
     {"date":"2026-12-02","commit":"5be2560","pr":636,"id":"halovpn","name":"HaloVPN","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"security.protocols","grade":"ok"},{"key":"infra.hosting"},{"key":"infra.countries","from":"32","to":"30"},{"key":"features.obfuscation","grade":"good"},{"key":"clients.open_source","grade":"bad"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"98818f3","pr":635,"id":"mullvad","name":"Mullvad VPN","checked":true,"changes":[{"key":"security.dns","grade":"good"},{"key":"infra.servers","from":"553","to":"559"}]},
     {"date":"2026-12-02","commit":"423d515","pr":634,"id":"ivpn","name":"IVPN","checked":true,"changes":[{"key":"transparency.audits","grade":"ok"},{"key":"transparency.canary","grade":"good"}]},
