@@ -1,6 +1,8 @@
 {
-  "commit": "51379b92adcbabf233563fbc694b79c4f0c5a4a6",
+  "commit": "c21fedcd414bec2e459fe9592882a45f7471070e",
   "entries": [
+    {"date":"2026-12-02","commit":"c21fedc","pr":644,"id":"maxivpn","name":"MaxiVPN","checked":true},
+    {"date":"2026-12-02","commit":"60a643a","pr":641,"id":"tuxler-vpn","name":"Tuxler VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"logging.traffic"},{"key":"logging.dns","from":"Unknown","to":"Aggregated only (claimed)","grade":"ok"},{"key":"logging.source_ip"},{"key":"account.email","grade":"bad"},{"key":"clients.open_source","grade":"bad"},{"key":"pricing.free_tier"},{"key":"other.concerns","grade":"bad"}]},
     {"date":"2026-12-02","commit":"51379b9","pr":643,"id":"bitdefender-vpn","name":"Bitdefender VPN","checked":true},
     {"date":"2026-12-02","commit":"cdccbc2","pr":642,"id":"avg-secure-vpn","name":"AVG Secure VPN","checked":true},
     {"date":"2026-12-02","commit":"2236982","pr":640,"id":"yoga-vpn","name":"Yoga VPN","checked":true,"changes":[{"key":"identity.team","grade":"bad"},{"key":"identity.sister_brands"},{"key":"clients.platforms"}]},
