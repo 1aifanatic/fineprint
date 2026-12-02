@@ -1,6 +1,7 @@
 {
-  "commit": "c266b0a2638317957f7b04e84875ccebd7babf79",
+  "commit": "13d3b5d4765b4861d108799f941d0b13020914ee",
   "entries": [
+    {"date":"2026-12-02","commit":"13d3b5d","pr":621,"id":"quickq","name":"QuickQ","checked":true,"changes":[{"key":"account.email","grade":"ok"},{"key":"account.payment","grade":"ok"},{"key":"security.protocols","grade":"bad"},{"key":"security.kill_switch"},{"key":"security.dns","grade":"bad"},{"key":"features.obfuscation","grade":"good"},{"key":"features.split_tunnel"},{"key":"ethics.affiliates","grade":"ok"}]},
     {"date":"2026-12-02","commit":"c266b0a","pr":620,"id":"orchid","name":"Orchid","checked":true},
     {"date":"2026-12-02","commit":"8b70733","pr":619,"id":"octohide-vpn","name":"Octohide VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"2baeec5","pr":618,"id":"now-vpn","name":"Now VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
