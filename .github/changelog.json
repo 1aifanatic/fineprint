@@ -1,6 +1,7 @@
 {
-  "commit": "e3a221560f37a0d996909953f459fa223d024361",
+  "commit": "0e4afad32fa2111b27bdd71f41fdfcae456c5b42",
   "entries": [
+    {"date":"2026-12-02","commit":"0e4afad","pr":633,"id":"azirevpn","name":"AzireVPN","checked":true,"changes":[{"key":"transparency.canary","grade":"good"},{"key":"infra.servers"},{"key":"infra.countries","from":"36","to":"35"}]},
     {"date":"2026-12-02","commit":"e3a2215","pr":632,"id":"vpn-lumos","name":"VPN Lumos","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.acquisitions"},{"key":"jurisdiction.hq"},{"key":"jurisdiction.entities","added":["Türkiye"]},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"5717724","pr":631,"id":"wire-vpn","name":"WireVPN","checked":true},
     {"date":"2026-12-02","commit":"02b776d","pr":630,"id":"vpnify","name":"vpnify","checked":true,"changes":[{"key":"security.protocols","grade":"good"},{"key":"security.kill_switch","grade":"ok"},{"key":"features.obfuscation"},{"key":"features.split_tunnel"},{"key":"features.blocking"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"},{"key":"pricing.free_tier"}]},
