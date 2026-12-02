@@ -1,6 +1,8 @@
 {
-  "commit": "b0ddfdf59543bfff8836007e592338a5fc0086b4",
+  "commit": "8686f681fe9236bc35d40bfbfffebff5befbbe2c",
   "entries": [
+    {"date":"2026-12-02","commit":"a3439c7","pr":682,"id":"edge-vpn","name":"Edge VPN","checked":true,"changes":[{"key":"clients.trackers","from":"7 (tested)","to":"8 (tested)","grade":"bad"}]},
+    {"date":"2026-12-02","commit":"d1babc2","pr":681,"id":"eventvpn","name":"EventVPN","checked":true},
     {"date":"2026-12-02","commit":"b0ddfdf","pr":680,"id":"veepn","name":"VeePN","checked":true},
     {"date":"2026-12-02","commit":"1de408b","pr":679,"id":"norton-vpn","name":"Norton VPN","checked":true},
     {"date":"2026-12-02","commit":"fe24433","pr":678,"id":"privadovpn","name":"PrivadoVPN","checked":true,"changes":[{"key":"infra.servers","from":"233","to":"234"},{"key":"clients.trackers","grade":"bad"}]},
