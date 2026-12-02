@@ -1,6 +1,7 @@
 {
-  "commit": "b5331204a5de7c9597bd10d0d12345ab0b1c8efc",
+  "commit": "fe244331ed6739df4036c111ad70752e9babb9e1",
   "entries": [
+    {"date":"2026-12-02","commit":"fe24433","pr":678,"id":"privadovpn","name":"PrivadoVPN","checked":true,"changes":[{"key":"infra.servers","from":"233","to":"234"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"aa44067","pr":677,"id":"vyprvpn","name":"VyprVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"63ce24a","pr":676,"id":"phone-guardian-vpn","name":"Phone Guardian VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"95d5ea5","pr":675,"id":"malwarebytes-privacy-vpn","name":"Malwarebytes Privacy VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
