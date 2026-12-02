@@ -1,6 +1,7 @@
 {
-  "commit": "132a11618fea1be6f3856ca66b70d5abd1557864",
+  "commit": "18bd1dde6c664e149f4130099947dfcbb1cbcaee",
   "entries": [
+    {"date":"2026-12-02","commit":"18bd1dd","pr":658,"id":"hma","name":"HMA VPN","checked":true,"changes":[{"key":"transparency.incidents","grade":"good"}]},
     {"date":"2026-12-02","commit":"132a116","pr":657,"id":"viva-vpn","name":"Viva VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
     {"date":"2026-12-02","commit":"7574907","pr":656,"id":"vpn-vault","name":"VPN Vault","checked":true,"changes":[{"key":"identity.legal_entity","from":"Appsverse Inc.","to":"Meteor Mobile LLC"},{"key":"identity.owner","from":"Unknown","to":"Tempest"},{"key":"identity.team","from":"Anonymous","to":"Some people named","grade":"ok"},{"key":"identity.sister_brands"},{"key":"identity.acquisitions","from":"None","to":"Unknown"},{"key":"jurisdiction.entities"}]},
     {"date":"2026-12-02","commit":"eb93f11","pr":655,"id":"intego-vpn","name":"Intego VPN","changes":[{"key":"identity.sister_brands"}]},
