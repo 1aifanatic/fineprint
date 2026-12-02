@@ -1,6 +1,8 @@
 {
-  "commit": "b29e6594a8e42a9a1a8ab545434fd8e9062f9a78",
+  "commit": "c8301041c660af03d22d8d3ba37d96800868849d",
   "entries": [
+    {"date":"2026-12-02","commit":"c830104","pr":664,"id":"f-secure-vpn","name":"F-Secure VPN","checked":true},
+    {"date":"2026-12-02","commit":"0d555d0","pr":663,"id":"eset-vpn","name":"ESET VPN","checked":true},
     {"date":"2026-12-02","commit":"b29e659","pr":662,"id":"fusvob-vpn","name":"Fusvob VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"c8d9887","pr":661,"id":"sota-vpn","name":"Sota VPN","checked":true,"changes":[{"key":"security.protocols","grade":"bad"},{"key":"security.dns","grade":"bad"},{"key":"features.obfuscation","grade":"good"},{"key":"features.split_tunnel"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"ea4a646","pr":660,"id":"fastestvpn","name":"FastestVPN","checked":true},
