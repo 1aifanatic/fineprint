@@ -1,6 +1,7 @@
 {
-  "commit": "cdccbc2eeb9ee6405e6d35b93a25c9dd957b0128",
+  "commit": "51379b92adcbabf233563fbc694b79c4f0c5a4a6",
   "entries": [
+    {"date":"2026-12-02","commit":"51379b9","pr":643,"id":"bitdefender-vpn","name":"Bitdefender VPN","checked":true},
     {"date":"2026-12-02","commit":"cdccbc2","pr":642,"id":"avg-secure-vpn","name":"AVG Secure VPN","checked":true},
     {"date":"2026-12-02","commit":"2236982","pr":640,"id":"yoga-vpn","name":"Yoga VPN","checked":true,"changes":[{"key":"identity.team","grade":"bad"},{"key":"identity.sister_brands"},{"key":"clients.platforms"}]},
     {"date":"2026-12-02","commit":"245b2db","pr":639,"id":"supervpn","name":"SuperVPN","checked":true},
