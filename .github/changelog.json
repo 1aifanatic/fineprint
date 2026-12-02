@@ -1,6 +1,8 @@
 {
-  "commit": "ea4a646d1cd584ba6450e3436f84503c07f2b32a",
+  "commit": "b29e6594a8e42a9a1a8ab545434fd8e9062f9a78",
   "entries": [
+    {"date":"2026-12-02","commit":"b29e659","pr":662,"id":"fusvob-vpn","name":"Fusvob VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
+    {"date":"2026-12-02","commit":"c8d9887","pr":661,"id":"sota-vpn","name":"Sota VPN","checked":true,"changes":[{"key":"security.protocols","grade":"bad"},{"key":"security.dns","grade":"bad"},{"key":"features.obfuscation","grade":"good"},{"key":"features.split_tunnel"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"ea4a646","pr":660,"id":"fastestvpn","name":"FastestVPN","checked":true},
     {"date":"2026-12-02","commit":"97673ce","pr":659,"id":"hotspot-shield","name":"Hotspot Shield","checked":true},
     {"date":"2026-12-02","commit":"18bd1dd","pr":658,"id":"hma","name":"HMA VPN","checked":true,"changes":[{"key":"transparency.incidents","grade":"good"}]},
