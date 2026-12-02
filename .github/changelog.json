@@ -1,6 +1,7 @@
 {
-  "commit": "423d515e3a3fecd8accc0b406e8efa3f2de60dea",
+  "commit": "98818f3a9b67f26e4adbd4487ec9e042403ccb7c",
   "entries": [
+    {"date":"2026-12-02","commit":"98818f3","pr":635,"id":"mullvad","name":"Mullvad VPN","checked":true,"changes":[{"key":"security.dns","grade":"good"},{"key":"infra.servers","from":"553","to":"559"}]},
     {"date":"2026-12-02","commit":"423d515","pr":634,"id":"ivpn","name":"IVPN","checked":true,"changes":[{"key":"transparency.audits","grade":"ok"},{"key":"transparency.canary","grade":"good"}]},
     {"date":"2026-12-02","commit":"0e4afad","pr":633,"id":"azirevpn","name":"AzireVPN","checked":true,"changes":[{"key":"transparency.canary","grade":"good"},{"key":"infra.servers"},{"key":"infra.countries","from":"36","to":"35"}]},
     {"date":"2026-12-02","commit":"e3a2215","pr":632,"id":"vpn-lumos","name":"VPN Lumos","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.acquisitions"},{"key":"jurisdiction.hq"},{"key":"jurisdiction.entities","added":["Türkiye"]},{"key":"clients.trackers","grade":"bad"}]},
