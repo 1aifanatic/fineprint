@@ -1,6 +1,8 @@
 {
-  "commit": "18bd1dde6c664e149f4130099947dfcbb1cbcaee",
+  "commit": "ea4a646d1cd584ba6450e3436f84503c07f2b32a",
   "entries": [
+    {"date":"2026-12-02","commit":"ea4a646","pr":660,"id":"fastestvpn","name":"FastestVPN","checked":true},
+    {"date":"2026-12-02","commit":"97673ce","pr":659,"id":"hotspot-shield","name":"Hotspot Shield","checked":true},
     {"date":"2026-12-02","commit":"18bd1dd","pr":658,"id":"hma","name":"HMA VPN","checked":true,"changes":[{"key":"transparency.incidents","grade":"good"}]},
     {"date":"2026-12-02","commit":"132a116","pr":657,"id":"viva-vpn","name":"Viva VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
     {"date":"2026-12-02","commit":"7574907","pr":656,"id":"vpn-vault","name":"VPN Vault","checked":true,"changes":[{"key":"identity.legal_entity","from":"Appsverse Inc.","to":"Meteor Mobile LLC"},{"key":"identity.owner","from":"Unknown","to":"Tempest"},{"key":"identity.team","from":"Anonymous","to":"Some people named","grade":"ok"},{"key":"identity.sister_brands"},{"key":"identity.acquisitions","from":"None","to":"Unknown"},{"key":"jurisdiction.entities"}]},
