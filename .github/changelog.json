@@ -1,6 +1,8 @@
 {
-  "commit": "47adad343aa419b0e810f629641197bf022b0ba7",
+  "commit": "f3c7a11dac35896f2dbc1daf89f200fea3fb0947",
   "entries": [
+    {"date":"2026-12-02","commit":"f3c7a11","pr":653,"id":"private-internet-access","name":"Private Internet Access","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"transparency.report","grade":"good"},{"key":"transparency.incidents","grade":"good"}]},
+    {"date":"2026-12-02","commit":"9c36224","pr":652,"id":"purevpn","name":"PureVPN","checked":true,"changes":[{"key":"infra.countries","from":"65","to":"93"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"47adad3","pr":651,"id":"cyberghost","name":"CyberGhost VPN","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"transparency.report","grade":"good"},{"key":"infra.servers","from":"9645","to":"9277"}]},
     {"date":"2026-12-02","commit":"2a6a4a6","pr":650,"id":"surfshark","name":"Surfshark","checked":true,"changes":[{"key":"logging.traffic","grade":"good"},{"key":"logging.dns","grade":"good"},{"key":"logging.timestamps","grade":"ok"},{"key":"logging.source_ip","grade":"ok"},{"key":"account.email","grade":"bad"},{"key":"account.personal_data","grade":"good"},{"key":"security.protocols","grade":"good"},{"key":"features.split_tunnel"},{"key":"features.blocking"},{"key":"clients.telemetry"}]},
     {"date":"2026-12-02","commit":"a0ec99a","pr":649,"id":"expressvpn","name":"ExpressVPN","checked":true,"changes":[{"key":"identity.team","grade":"ok"},{"key":"identity.sister_brands"},{"key":"identity.acquisitions"},{"key":"jurisdiction.hq"},{"key":"logging.timestamps","grade":"ok"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip","grade":"good"},{"key":"account.personal_data","grade":"good"},{"key":"account.payment","grade":"bad"},{"key":"security.post_quantum","grade":"good"},{"key":"clients.telemetry","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"}]},
