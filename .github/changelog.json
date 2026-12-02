@@ -1,6 +1,8 @@
 {
-  "commit": "555b02444bb87f38b83e23c59909bc1901b843cd",
+  "commit": "9439d65ea713ac4213caf2e49ec529ca46e1a1ec",
   "entries": [
+    {"date":"2026-12-02","commit":"9439d65","pr":672,"id":"best-vpn","name":"Best VPN","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"logging.bandwidth"},{"key":"security.dns"},{"key":"infra.countries"},{"key":"clients.telemetry"},{"key":"pricing.monthly"},{"key":"pricing.best"},{"key":"pricing.renewal_increase"},{"key":"ethics.misleading_claims","grade":"bad"}]},
+    {"date":"2026-12-02","commit":"8fd4cfe","pr":671,"id":"melon-vpn","name":"Melon VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
     {"date":"2026-12-02","commit":"555b024","pr":670,"id":"strongvpn","name":"StrongVPN","checked":true},
     {"date":"2026-12-02","commit":"2bb7638","pr":669,"id":"ipvanish","name":"IPVanish","checked":true,"changes":[{"key":"infra.servers","from":"3400","to":"3650"}]},
     {"date":"2026-12-02","commit":"047b0c8","pr":668,"id":"proton-vpn","name":"Proton VPN","checked":true,"changes":[{"key":"infra.servers","from":"21,722","to":"22,300"},{"key":"clients.trackers","from":"1","to":"1 (tested)","grade":"bad"}]},
