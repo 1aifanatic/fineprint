@@ -1,6 +1,7 @@
 {
-  "commit": "a79932af262d8b2a3e64acc9b10af829f094e155",
+  "commit": "80186695d6716cf8eca52cd47e0f00cc81d1b6d2",
   "entries": [
+    {"date":"2026-12-02","commit":"8018669","pr":624,"id":"super-vpn","name":"Super VPN","checked":true,"changes":[{"key":"identity.sister_brands","added":["Proxy Master"]}]},
     {"date":"2026-12-02","commit":"a79932a","pr":623,"id":"setupvpn","name":"SetupVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"ba7d422","pr":622,"id":"secure-vpn","name":"Secure VPN","checked":true},
     {"date":"2026-12-02","commit":"13d3b5d","pr":621,"id":"quickq","name":"QuickQ","checked":true,"changes":[{"key":"account.email","grade":"ok"},{"key":"account.payment","grade":"ok"},{"key":"security.protocols","grade":"bad"},{"key":"security.kill_switch"},{"key":"security.dns","grade":"bad"},{"key":"features.obfuscation","grade":"good"},{"key":"features.split_tunnel"},{"key":"ethics.affiliates","grade":"ok"}]},
