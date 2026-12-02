@@ -1,6 +1,8 @@
 {
-  "commit": "f3c7a11dac35896f2dbc1daf89f200fea3fb0947",
+  "commit": "6f926a7d20c840633c1ad7478d21c93e074c67d6",
   "entries": [
+    {"date":"2026-12-02","commit":"eb93f11","pr":655,"id":"intego-vpn","name":"Intego VPN","changes":[{"key":"identity.sister_brands"}]},
+    {"date":"2026-12-02","commit":"770a545","pr":654,"id":"eventvpn","name":"EventVPN","changes":[{"key":"identity.owner"},{"key":"identity.sister_brands"},{"key":"account.email","grade":"good"},{"key":"security.protocols","grade":"good"},{"key":"security.post_quantum","grade":"good"},{"key":"infra.ram_only","grade":"good"},{"key":"infra.hosting"},{"key":"features.split_tunnel"},{"key":"clients.trackers"},{"key":"pricing.monthly"},{"key":"pricing.free_tier"}]},
     {"date":"2026-12-02","commit":"f3c7a11","pr":653,"id":"private-internet-access","name":"Private Internet Access","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"transparency.report","grade":"good"},{"key":"transparency.incidents","grade":"good"}]},
     {"date":"2026-12-02","commit":"9c36224","pr":652,"id":"purevpn","name":"PureVPN","checked":true,"changes":[{"key":"infra.countries","from":"65","to":"93"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"47adad3","pr":651,"id":"cyberghost","name":"CyberGhost VPN","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"transparency.report","grade":"good"},{"key":"infra.servers","from":"9645","to":"9277"}]},
