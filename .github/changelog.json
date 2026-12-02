@@ -1,6 +1,8 @@
 {
-  "commit": "212e76a097727bc7405d55235651f7065008e32b",
+  "commit": "63ce24abe09abb02ea12e137f0c0d57a565642ee",
   "entries": [
+    {"date":"2026-12-02","commit":"63ce24a","pr":676,"id":"phone-guardian-vpn","name":"Phone Guardian VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
+    {"date":"2026-12-02","commit":"95d5ea5","pr":675,"id":"malwarebytes-privacy-vpn","name":"Malwarebytes Privacy VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"d838b64","pr":674,"id":"privatevpn","name":"PrivateVPN","checked":true,"changes":[{"key":"identity.owner"},{"key":"identity.founded"},{"key":"identity.team","grade":"ok"},{"key":"identity.sister_brands"},{"key":"identity.acquisitions"},{"key":"clients.platforms"},{"key":"ethics.review_sites"}]},
     {"date":"2026-12-02","commit":"ce18710","pr":673,"id":"bvpn","name":"bVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.founded"},{"key":"account.email","grade":"bad"},{"key":"clients.platforms"},{"key":"pricing.free_tier"}]},
     {"date":"2026-12-02","commit":"9439d65","pr":672,"id":"best-vpn","name":"Best VPN","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"logging.bandwidth"},{"key":"security.dns"},{"key":"infra.countries"},{"key":"clients.telemetry"},{"key":"pricing.monthly"},{"key":"pricing.best"},{"key":"pricing.renewal_increase"},{"key":"ethics.misleading_claims","grade":"bad"}]},
