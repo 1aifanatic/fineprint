@@ -1,6 +1,7 @@
 {
-  "commit": "91169e8d2ac44c3976d8211cd5714c2d0046f969",
+  "commit": "bf15f9adfe42bb2c227950824498ed7c2bee5bb0",
   "entries": [
+    {"date":"2026-12-02","commit":"bf15f9a","pr":627,"id":"ultrasurf","name":"Ultrasurf","checked":true},
     {"date":"2026-12-02","commit":"91169e8","pr":626,"id":"tiptop-vpn","name":"TipTop VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"cd02469","pr":625,"id":"symlex-vpn","name":"Symlex VPN","checked":true,"changes":[{"key":"account.payment","grade":"bad"},{"key":"security.dns"},{"key":"infra.servers"},{"key":"infra.countries"},{"key":"clients.telemetry"}]},
     {"date":"2026-12-02","commit":"8018669","pr":624,"id":"super-vpn","name":"Super VPN","checked":true,"changes":[{"key":"identity.sister_brands","added":["Proxy Master"]}]},
