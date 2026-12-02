@@ -1,6 +1,9 @@
 {
-  "commit": "8686f681fe9236bc35d40bfbfffebff5befbbe2c",
+  "commit": "f5d6f9b38f4d0f7afa0e0ce6bea779da3d1c7671",
   "entries": [
+    {"date":"2026-12-02","commit":"f5d6f9b","pr":685,"id":"skybluevpn","name":"SkyBlueVPN","checked":true},
+    {"date":"2026-12-02","commit":"4a5c2a5","pr":684,"id":"thunder-vpn","name":"Thunder VPN","checked":true},
+    {"date":"2026-12-02","commit":"c359c4d","pr":683,"id":"secure-signal-vpn","name":"Secure VPN (Secure Signal)","checked":true},
     {"date":"2026-12-02","commit":"a3439c7","pr":682,"id":"edge-vpn","name":"Edge VPN","checked":true,"changes":[{"key":"clients.trackers","from":"7 (tested)","to":"8 (tested)","grade":"bad"}]},
     {"date":"2026-12-02","commit":"d1babc2","pr":681,"id":"eventvpn","name":"EventVPN","checked":true},
     {"date":"2026-12-02","commit":"b0ddfdf","pr":680,"id":"veepn","name":"VeePN","checked":true},
