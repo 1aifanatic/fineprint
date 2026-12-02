@@ -1,6 +1,7 @@
 {
-  "commit": "8ede2c5de5e2298ff9432df850fde2d16b32004b",
+  "commit": "a0ec99affa881485825c0cf0a921c6a274afe2af",
   "entries": [
+    {"date":"2026-12-02","commit":"a0ec99a","pr":649,"id":"expressvpn","name":"ExpressVPN","checked":true,"changes":[{"key":"identity.team","grade":"ok"},{"key":"identity.sister_brands"},{"key":"identity.acquisitions"},{"key":"jurisdiction.hq"},{"key":"logging.timestamps","grade":"ok"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip","grade":"good"},{"key":"account.personal_data","grade":"good"},{"key":"account.payment","grade":"bad"},{"key":"security.post_quantum","grade":"good"},{"key":"clients.telemetry","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"}]},
     {"date":"2026-12-02","commit":"8ede2c5","pr":648,"id":"tunnelbear","name":"TunnelBear","checked":true},
     {"date":"2026-12-02","commit":"6e9f146","pr":647,"id":"hide-me","name":"hide.me VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"86d2fa3","pr":646,"id":"clearvpn","name":"ClearVPN","checked":true,"changes":[{"key":"transparency.bug_bounty","grade":"good"},{"key":"security.protocols","grade":"good"},{"key":"features.split_tunnel"},{"key":"clients.trackers","grade":"bad"}]},
