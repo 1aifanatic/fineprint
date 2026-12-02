@@ -1,6 +1,7 @@
 {
-  "commit": "f5d6f9b38f4d0f7afa0e0ce6bea779da3d1c7671",
+  "commit": "4d426709ffd66752d994ecaa68debfc9a3553f76",
   "entries": [
+    {"date":"2026-12-02","commit":"f2f8dc0","pr":686,"id":"bullvpn","name":"BullVPN","checked":true},
     {"date":"2026-12-02","commit":"f5d6f9b","pr":685,"id":"skybluevpn","name":"SkyBlueVPN","checked":true},
     {"date":"2026-12-02","commit":"4a5c2a5","pr":684,"id":"thunder-vpn","name":"Thunder VPN","checked":true},
     {"date":"2026-12-02","commit":"c359c4d","pr":683,"id":"secure-signal-vpn","name":"Secure VPN (Secure Signal)","checked":true},
