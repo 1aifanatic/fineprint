@@ -1,6 +1,7 @@
 {
-  "commit": "cd024693edcb9ee75019fe9a58733e796084fc5b",
+  "commit": "91169e8d2ac44c3976d8211cd5714c2d0046f969",
   "entries": [
+    {"date":"2026-12-02","commit":"91169e8","pr":626,"id":"tiptop-vpn","name":"TipTop VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"cd02469","pr":625,"id":"symlex-vpn","name":"Symlex VPN","checked":true,"changes":[{"key":"account.payment","grade":"bad"},{"key":"security.dns"},{"key":"infra.servers"},{"key":"infra.countries"},{"key":"clients.telemetry"}]},
     {"date":"2026-12-02","commit":"8018669","pr":624,"id":"super-vpn","name":"Super VPN","checked":true,"changes":[{"key":"identity.sister_brands","added":["Proxy Master"]}]},
     {"date":"2026-12-02","commit":"a79932a","pr":623,"id":"setupvpn","name":"SetupVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
