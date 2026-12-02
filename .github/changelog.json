@@ -1,6 +1,8 @@
 {
-  "commit": "6f926a7d20c840633c1ad7478d21c93e074c67d6",
+  "commit": "132a11618fea1be6f3856ca66b70d5abd1557864",
   "entries": [
+    {"date":"2026-12-02","commit":"132a116","pr":657,"id":"viva-vpn","name":"Viva VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
+    {"date":"2026-12-02","commit":"7574907","pr":656,"id":"vpn-vault","name":"VPN Vault","checked":true,"changes":[{"key":"identity.legal_entity","from":"Appsverse Inc.","to":"Meteor Mobile LLC"},{"key":"identity.owner","from":"Unknown","to":"Tempest"},{"key":"identity.team","from":"Anonymous","to":"Some people named","grade":"ok"},{"key":"identity.sister_brands"},{"key":"identity.acquisitions","from":"None","to":"Unknown"},{"key":"jurisdiction.entities"}]},
     {"date":"2026-12-02","commit":"eb93f11","pr":655,"id":"intego-vpn","name":"Intego VPN","changes":[{"key":"identity.sister_brands"}]},
     {"date":"2026-12-02","commit":"770a545","pr":654,"id":"eventvpn","name":"EventVPN","changes":[{"key":"identity.owner"},{"key":"identity.sister_brands"},{"key":"account.email","grade":"good"},{"key":"security.protocols","grade":"good"},{"key":"security.post_quantum","grade":"good"},{"key":"infra.ram_only","grade":"good"},{"key":"infra.hosting"},{"key":"features.split_tunnel"},{"key":"clients.trackers"},{"key":"pricing.monthly"},{"key":"pricing.free_tier"}]},
     {"date":"2026-12-02","commit":"f3c7a11","pr":653,"id":"private-internet-access","name":"Private Internet Access","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"transparency.report","grade":"good"},{"key":"transparency.incidents","grade":"good"}]},
