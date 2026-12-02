@@ -1,6 +1,7 @@
 {
-  "commit": "7364b51d0f000be45eb0838ca9b656e071790d7e",
+  "commit": "99254036e1e79c0e34ce969d595b17ba74b2ef9f",
   "entries": [
+    {"date":"2026-12-02","commit":"9925403","pr":616,"id":"mena-vpn","name":"MenaVPN","checked":true,"changes":[{"key":"identity.website"},{"key":"identity.founded"},{"key":"features.connections","grade":"ok"},{"key":"clients.platforms"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-02","commit":"7364b51","pr":615,"id":"jumpjump-vpn","name":"JumpJump VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.founded"},{"key":"identity.sister_brands"},{"key":"account.payment","grade":"bad"},{"key":"clients.platforms"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"},{"key":"pricing.monthly"},{"key":"pricing.renewal_increase","grade":"good"}]},
     {"date":"2026-12-02","commit":"499e836","pr":614,"id":"hirovpn","name":"Hiro VPN","checked":true,"changes":[{"key":"security.dns"},{"key":"clients.telemetry"},{"key":"clients.trackers","from":"7 (tested)","to":"22 (tested)","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"},{"key":"ethics.review_sites"}]},
     {"date":"2026-12-01","commit":"92f4021","pr":613,"id":"freevpn-org","name":"Free VPN .org","checked":true,"changes":[{"key":"identity.owner"},{"key":"identity.sister_brands"},{"key":"security.kill_switch","grade":"ok"}]},
