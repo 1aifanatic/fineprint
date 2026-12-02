@@ -1,6 +1,8 @@
 {
-  "commit": "13d3b5d4765b4861d108799f941d0b13020914ee",
+  "commit": "a79932af262d8b2a3e64acc9b10af829f094e155",
   "entries": [
+    {"date":"2026-12-02","commit":"a79932a","pr":623,"id":"setupvpn","name":"SetupVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
+    {"date":"2026-12-02","commit":"ba7d422","pr":622,"id":"secure-vpn","name":"Secure VPN","checked":true},
     {"date":"2026-12-02","commit":"13d3b5d","pr":621,"id":"quickq","name":"QuickQ","checked":true,"changes":[{"key":"account.email","grade":"ok"},{"key":"account.payment","grade":"ok"},{"key":"security.protocols","grade":"bad"},{"key":"security.kill_switch"},{"key":"security.dns","grade":"bad"},{"key":"features.obfuscation","grade":"good"},{"key":"features.split_tunnel"},{"key":"ethics.affiliates","grade":"ok"}]},
     {"date":"2026-12-02","commit":"c266b0a","pr":620,"id":"orchid","name":"Orchid","checked":true},
     {"date":"2026-12-02","commit":"8b70733","pr":619,"id":"octohide-vpn","name":"Octohide VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
