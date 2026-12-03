@@ -1,6 +1,8 @@
 {
-  "commit": "367ebdd841a3100fe300ba0ca686ce896b365d3c",
+  "commit": "4be2e67ed20694edeae43dc6fe06fcb748111bb0",
   "entries": [
+    {"date":"2026-12-03","commit":"4be2e67","pr":700,"id":"guardian","name":"Guardian Firewall + VPN","checked":true,"changes":[{"key":"infra.servers"}]},
+    {"date":"2026-12-03","commit":"37d308b","pr":699,"id":"gnuvpn","name":"GnuVPN","checked":true},
     {"date":"2026-12-03","commit":"367ebdd","pr":698,"id":"g-data-vpn","name":"G DATA VPN","checked":true},
     {"date":"2026-12-03","commit":"a734bad","pr":697,"id":"flowvpn","name":"FlowVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-03","commit":"a86e757","pr":696,"id":"duckduckgo-vpn","name":"DuckDuckGo VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
