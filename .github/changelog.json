@@ -1,6 +1,8 @@
 {
-  "commit": "c4f750c6b7ebfa0f92d4370c2d853e5813e8c2e6",
+  "commit": "e071bd07a88d6f80408b71a1105c3ed747909883",
   "entries": [
+    {"date":"2026-12-03","commit":"e071bd0","pr":690,"id":"argovpn","name":"ArgoVPN","checked":true},
+    {"date":"2026-12-03","commit":"1b36017","pr":689,"id":"airvpn","name":"AirVPN","checked":true,"changes":[{"key":"infra.servers","from":"250","to":"246"},{"key":"infra.countries","from":"23","to":"22"}]},
     {"date":"2026-12-02","commit":"28eada3","pr":688,"id":"speedify","name":"Speedify","checked":true},
     {"date":"2026-12-02","commit":"ee03ff3","pr":687,"id":"geph","name":"Geph","checked":true},
     {"date":"2026-12-02","commit":"f2f8dc0","pr":686,"id":"bullvpn","name":"BullVPN","checked":true},
