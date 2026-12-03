@@ -1,6 +1,7 @@
 {
-  "commit": "a734bad2d4ea06fa18282f538b7a9e8bcd413d1b",
+  "commit": "367ebdd841a3100fe300ba0ca686ce896b365d3c",
   "entries": [
+    {"date":"2026-12-03","commit":"367ebdd","pr":698,"id":"g-data-vpn","name":"G DATA VPN","checked":true},
     {"date":"2026-12-03","commit":"a734bad","pr":697,"id":"flowvpn","name":"FlowVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-03","commit":"a86e757","pr":696,"id":"duckduckgo-vpn","name":"DuckDuckGo VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-03","commit":"0fb1d3d","pr":695,"id":"cryptostorm","name":"cryptostorm","checked":true,"changes":[{"key":"infra.servers"},{"key":"infra.countries"}]},
