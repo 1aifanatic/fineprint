@@ -1,6 +1,7 @@
 {
-  "commit": "a86e7573f344f529bb1fb09650dcfe411b9d5ca0",
+  "commit": "a734bad2d4ea06fa18282f538b7a9e8bcd413d1b",
   "entries": [
+    {"date":"2026-12-03","commit":"a734bad","pr":697,"id":"flowvpn","name":"FlowVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-03","commit":"a86e757","pr":696,"id":"duckduckgo-vpn","name":"DuckDuckGo VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-03","commit":"0fb1d3d","pr":695,"id":"cryptostorm","name":"cryptostorm","checked":true,"changes":[{"key":"infra.servers"},{"key":"infra.countries"}]},
     {"date":"2026-12-03","commit":"50590f7","pr":694,"id":"cloudflare-warp","name":"Cloudflare WARP","checked":true},
