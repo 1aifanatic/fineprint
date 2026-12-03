@@ -1,6 +1,7 @@
 {
-  "commit": "8b6fc8f078aad95200bd0722cf92cc4216b6651d",
+  "commit": "a966e1fd5a0f03fc4645ef0cfbb1cfe39d993cb8",
   "entries": [
+    {"date":"2026-12-03","commit":"a966e1f","pr":692,"id":"blancvpn","name":"BlancVPN","checked":true,"changes":[{"key":"infra.countries","from":"47","to":"45"}]},
     {"date":"2026-12-03","commit":"8b6fc8f","pr":691,"id":"aura-vpn","name":"Aura VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-03","commit":"e071bd0","pr":690,"id":"argovpn","name":"ArgoVPN","checked":true},
     {"date":"2026-12-03","commit":"1b36017","pr":689,"id":"airvpn","name":"AirVPN","checked":true,"changes":[{"key":"infra.servers","from":"250","to":"246"},{"key":"infra.countries","from":"23","to":"22"}]},
