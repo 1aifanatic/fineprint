@@ -1,6 +1,7 @@
 {
-  "commit": "4be2e67ed20694edeae43dc6fe06fcb748111bb0",
+  "commit": "c5b106a2bbbc5687ec426fc54044860f0f426065",
   "entries": [
+    {"date":"2026-12-03","commit":"c5b106a","pr":701,"id":"guru-vpn","name":"Guru VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.founded"},{"key":"clients.platforms"},{"key":"pricing.free_tier"}]},
     {"date":"2026-12-03","commit":"4be2e67","pr":700,"id":"guardian","name":"Guardian Firewall + VPN","checked":true,"changes":[{"key":"infra.servers"}]},
     {"date":"2026-12-03","commit":"37d308b","pr":699,"id":"gnuvpn","name":"GnuVPN","checked":true},
     {"date":"2026-12-03","commit":"367ebdd","pr":698,"id":"g-data-vpn","name":"G DATA VPN","checked":true},
