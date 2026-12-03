@@ -1,6 +1,8 @@
 {
-  "commit": "c047e2cc9b57fbb9a927833cfe70e8c2e21eebfb",
+  "commit": "0fb1d3dabcf21812472993553e9a045a6bc02de2",
   "entries": [
+    {"date":"2026-12-03","commit":"0fb1d3d","pr":695,"id":"cryptostorm","name":"cryptostorm","checked":true,"changes":[{"key":"infra.servers"},{"key":"infra.countries"}]},
+    {"date":"2026-12-03","commit":"50590f7","pr":694,"id":"cloudflare-warp","name":"Cloudflare WARP","checked":true},
     {"date":"2026-12-03","commit":"c047e2c","pr":693,"id":"brave-vpn","name":"Brave VPN","checked":true,"changes":[{"key":"infra.servers"}]},
     {"date":"2026-12-03","commit":"a966e1f","pr":692,"id":"blancvpn","name":"BlancVPN","checked":true,"changes":[{"key":"infra.countries","from":"47","to":"45"}]},
     {"date":"2026-12-03","commit":"8b6fc8f","pr":691,"id":"aura-vpn","name":"Aura VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
