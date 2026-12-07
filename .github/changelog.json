@@ -1,6 +1,7 @@
 {
-  "commit": "737f381978c1db534b1fb8dad1d111c8b03e37ee",
+  "commit": "916fd416b1a3d5ee19fc62013e2c284843e3d09e",
   "entries": [
+    {"date":"2026-12-07","commit":"916fd41","pr":709,"id":"mozilla-vpn","name":"Mozilla VPN","checked":true,"changes":[{"key":"features.obfuscation","grade":"good"},{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"737f381","pr":708,"id":"lockdown-privacy","name":"Lockdown Privacy","checked":true,"changes":[{"key":"identity.owner","from":"Unknown","to":"Newry Global Media"},{"key":"identity.team","grade":"ok"},{"key":"identity.acquisitions"}]},
     {"date":"2026-12-03","commit":"4a33245","pr":702,"id":"intego-vpn","name":"Intego VPN","changes":[{"key":"pricing.renewal_increase","grade":"bad"}]},
     {"date":"2026-12-03","commit":"c5b106a","pr":701,"id":"guru-vpn","name":"Guru VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"identity.founded"},{"key":"clients.platforms"},{"key":"pricing.free_tier"}]},
