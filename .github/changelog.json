@@ -1,6 +1,7 @@
 {
-  "commit": "d04cd3bef2cf2d5bdbc66a245d451ef40303f83e",
+  "commit": "c193f6ae17dc3c779c13d4bb470244b4f29b22b9",
   "entries": [
+    {"date":"2026-12-07","commit":"c193f6a","pr":719,"id":"stolitomson-vpn","name":"Stolitomson VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"d04cd3b","pr":718,"id":"steganos-vpn","name":"Steganos VPN Online Shield","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"infra.servers"},{"key":"infra.countries","from":"44","to":"45"}]},
     {"date":"2026-12-07","commit":"0e2685f","pr":717,"id":"safeshell-vpn","name":"SafeShell VPN","checked":true,"changes":[{"key":"pricing.monthly"}]},
     {"date":"2026-12-07","commit":"feb759e","pr":716,"id":"runvpn","name":"RunVPN","checked":true,"changes":[{"key":"logging.traffic","grade":"bad"},{"key":"logging.dns","grade":"good"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip","grade":"bad"},{"key":"account.email","grade":"ok"},{"key":"account.payment","grade":"ok"},{"key":"security.protocols","grade":"bad"},{"key":"infra.hosting","grade":"ok"},{"key":"features.obfuscation","grade":"good"},{"key":"features.blocking"},{"key":"clients.platforms","added":["Browser extension"]},{"key":"clients.open_source","grade":"bad"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"},{"key":"pricing.monthly","from":"RUB 249.00/mo","to":"RUB 290.00/mo"},{"key":"ethics.misleading_claims","grade":"bad"}]},
