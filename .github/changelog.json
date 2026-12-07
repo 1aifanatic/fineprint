@@ -1,6 +1,7 @@
 {
-  "commit": "1b15ed73d60bc6738db688b6ad79263b952cc0e6",
+  "commit": "3c1a02007aca676366999ed703c820a1f308454c",
   "entries": [
+    {"date":"2026-12-07","commit":"3c1a020","pr":756,"id":"protasov-vpn","name":"Protasov VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"1b15ed7","pr":754,"id":"goose-vpn","name":"Goose VPN","checked":true},
     {"date":"2026-12-07","commit":"c3aff80","pr":753,"id":"forestvpn","name":"ForestVPN","checked":true,"changes":[{"key":"security.post_quantum","from":"Not available","to":"On by default (claimed)","grade":"good"},{"key":"infra.countries"},{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"b758ef6","pr":752,"id":"flyvpn","name":"FlyVPN","checked":true},
