@@ -1,6 +1,7 @@
 {
-  "commit": "6f3334cf81eb824b725833fbf5d654d6957b8b7b",
+  "commit": "bc7faac7659048af5af1507b4166caaa09ffa7b6",
   "entries": [
+    {"date":"2026-12-07","commit":"bc7faac","pr":734,"id":"realvpn","name":"RealVPN","checked":true},
     {"date":"2026-12-07","commit":"6f3334c","pr":733,"id":"obscura-vpn","name":"Obscura VPN","checked":true,"changes":[{"key":"infra.servers","from":"361","to":"486"},{"key":"infra.countries","from":"28","to":"48"},{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"ba4505b","pr":732,"id":"lightxtreme-vpn","name":"LightXtreme VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
     {"date":"2026-12-07","commit":"2d8c884","pr":731,"id":"hotvpn","name":"HotVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"logging.traffic"},{"key":"logging.dns"},{"key":"logging.timestamps","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"logging.bandwidth"},{"key":"logging.source_ip"},{"key":"clients.telemetry","from":"Unknown","to":"Can't be turned off (claimed)","grade":"bad"}]},
