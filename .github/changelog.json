@@ -1,6 +1,9 @@
 {
-  "commit": "455a430b8843094c89fcb0ca0a10199abec92066",
+  "commit": "3eb4bf3daee170be38fa36c8b3e3af79881b65de",
   "entries": [
+    {"date":"2026-12-07","commit":"3eb4bf3","pr":765,"id":"anonine","name":"Anonine","checked":true},
+    {"date":"2026-12-07","commit":"5508756","pr":764,"id":"1vpn","name":"1VPN","checked":true,"changes":[{"key":"security.dns","grade":"bad"},{"key":"infra.countries","from":"19","to":"35"},{"key":"clients.trackers","grade":"bad"}]},
+    {"date":"2026-12-07","commit":"d3a5058","pr":763,"id":"unblock-master","name":"Unblock Master VPN","checked":true,"changes":[{"key":"logging.timestamps","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"logging.bandwidth","from":"Unknown","to":"Aggregated only (claimed)","grade":"ok"},{"key":"logging.source_ip","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"clients.telemetry","from":"Opt-in","to":"Can't be turned off (claimed)","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"}]},
     {"date":"2026-12-07","commit":"455a430","pr":762,"id":"shellfire-vpn","name":"Shellfire VPN","checked":true,"changes":[{"key":"infra.servers","from":"55","to":"53"},{"key":"infra.countries","from":"40","to":"38"},{"key":"pricing.best","from":"€3.33/mo","to":"€5.00/mo"},{"key":"pricing.best_term","from":"24 months","to":"12 months"}]},
     {"date":"2026-12-07","commit":"f36cdb7","pr":761,"id":"red-shield-vpn","name":"Red Shield VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"c6f7d25","pr":760,"id":"pandavpn","name":"PandaVPN","checked":true,"changes":[{"key":"infra.countries","from":"103","to":"102"}]},
