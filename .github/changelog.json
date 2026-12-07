@@ -1,6 +1,7 @@
 {
-  "commit": "d26d58ba86d3b55be7025091487f7e1391c53714",
+  "commit": "9f0777353c2a8d6dd788580de7debdc7ee2f44d1",
   "entries": [
+    {"date":"2026-12-07","commit":"9f07773","pr":749,"id":"bolehvpn","name":"BolehVPN","checked":true},
     {"date":"2026-12-07","commit":"d26d58b","pr":748,"id":"bens-vpn","name":"Ben's VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"logging.traffic","grade":"good"},{"key":"logging.dns","grade":"good"},{"key":"logging.timestamps"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip"},{"key":"clients.telemetry","grade":"bad"},{"key":"pricing.refund_days","grade":"ok"}]},
     {"date":"2026-12-07","commit":"18748f1","pr":747,"id":"avast-premium-vpn","name":"Avast Premium VPN","checked":true},
     {"date":"2026-12-07","commit":"89088d6","pr":746,"id":"astrill","name":"Astrill VPN","checked":true,"changes":[{"key":"infra.countries","from":"54","to":"53"}]},
