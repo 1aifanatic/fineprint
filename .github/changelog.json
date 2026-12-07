@@ -1,6 +1,7 @@
 {
-  "commit": "b758ef6fd92e08708868fbe0dd57c96e0f3f38dc",
+  "commit": "c3aff80f2e985e9cc306e977c2f1a054a3a15f25",
   "entries": [
+    {"date":"2026-12-07","commit":"c3aff80","pr":753,"id":"forestvpn","name":"ForestVPN","checked":true,"changes":[{"key":"security.post_quantum","from":"Not available","to":"On by default (claimed)","grade":"good"},{"key":"infra.countries"},{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"b758ef6","pr":752,"id":"flyvpn","name":"FlyVPN","checked":true},
     {"date":"2026-12-07","commit":"bfed19d","pr":751,"id":"curevpn","name":"CureVPN","checked":true},
     {"date":"2026-12-07","commit":"016452e","pr":750,"id":"cactusvpn","name":"CactusVPN","checked":true},
