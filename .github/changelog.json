@@ -1,6 +1,7 @@
 {
-  "commit": "38dac0a57326fb3f50e95c414476f125643af157",
+  "commit": "4f0e40c59dcc83eccdb6d5628fa5527a17d989b3",
   "entries": [
+    {"date":"2026-12-07","commit":"4f0e40c","pr":724,"id":"amnezia-vpn","name":"Amnezia VPN","checked":true,"changes":[{"key":"infra.countries"},{"key":"pricing.best","from":"US$3.33/mo","to":"US$3.50/mo"},{"key":"pricing.refund_days","grade":"ok"}]},
     {"date":"2026-12-07","commit":"38dac0a","pr":723,"id":"zaychik-vpn","name":"Zaychik VPN","checked":true,"changes":[{"key":"clients.platforms"}]},
     {"date":"2026-12-07","commit":"de83565","pr":722,"id":"vpn-unlimited","name":"VPN Unlimited","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"3a5c650","pr":721,"id":"tera-vpn","name":"Tera VPN","checked":true},
