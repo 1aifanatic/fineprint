@@ -1,6 +1,8 @@
 {
-  "commit": "916fd416b1a3d5ee19fc62013e2c284843e3d09e",
+  "commit": "6f21ca150e89671751ccddff534cfe4aa5803378",
   "entries": [
+    {"date":"2026-12-07","commit":"6f21ca1","pr":711,"id":"nthlink","name":"nthLink","checked":true,"changes":[{"key":"jurisdiction.hq"},{"key":"logging.traffic"},{"key":"logging.dns"},{"key":"logging.timestamps"},{"key":"logging.bandwidth"},{"key":"logging.policy"},{"key":"transparency.audits","grade":"ok"},{"key":"account.email","grade":"good"},{"key":"account.personal_data","grade":"good"},{"key":"security.protocols","grade":"bad"},{"key":"features.connections","grade":"good"},{"key":"features.obfuscation","grade":"good"},{"key":"clients.platforms"},{"key":"clients.open_source","grade":"ok"},{"key":"clients.telemetry"},{"key":"clients.trackers","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"}]},
+    {"date":"2026-12-07","commit":"42d2ae6","pr":710,"id":"njalla-vpn","name":"Njalla VPN","checked":true,"changes":[{"key":"security.kill_switch"},{"key":"features.split_tunnel"},{"key":"clients.platforms"},{"key":"clients.open_source"},{"key":"clients.trackers"}]},
     {"date":"2026-12-07","commit":"916fd41","pr":709,"id":"mozilla-vpn","name":"Mozilla VPN","checked":true,"changes":[{"key":"features.obfuscation","grade":"good"},{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"737f381","pr":708,"id":"lockdown-privacy","name":"Lockdown Privacy","checked":true,"changes":[{"key":"identity.owner","from":"Unknown","to":"Newry Global Media"},{"key":"identity.team","grade":"ok"},{"key":"identity.acquisitions"}]},
     {"date":"2026-12-03","commit":"4a33245","pr":702,"id":"intego-vpn","name":"Intego VPN","changes":[{"key":"pricing.renewal_increase","grade":"bad"}]},
