@@ -1,6 +1,7 @@
 {
-  "commit": "f36cdb763b6e55d56b29366caa99b4a2ce0a6d58",
+  "commit": "455a430b8843094c89fcb0ca0a10199abec92066",
   "entries": [
+    {"date":"2026-12-07","commit":"455a430","pr":762,"id":"shellfire-vpn","name":"Shellfire VPN","checked":true,"changes":[{"key":"infra.servers","from":"55","to":"53"},{"key":"infra.countries","from":"40","to":"38"},{"key":"pricing.best","from":"€3.33/mo","to":"€5.00/mo"},{"key":"pricing.best_term","from":"24 months","to":"12 months"}]},
     {"date":"2026-12-07","commit":"f36cdb7","pr":761,"id":"red-shield-vpn","name":"Red Shield VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"c6f7d25","pr":760,"id":"pandavpn","name":"PandaVPN","checked":true,"changes":[{"key":"infra.countries","from":"103","to":"102"}]},
     {"date":"2026-12-07","commit":"8da1b39","pr":759,"id":"vpn-for-iphone","name":"VPN for iPhone","checked":true},
