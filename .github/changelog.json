@@ -1,6 +1,7 @@
 {
-  "commit": "00584fa973855a21cb24cdfe24a4e3a345d2b2cc",
+  "commit": "89088d6fa4639667c3660c4081275267771ebc18",
   "entries": [
+    {"date":"2026-12-07","commit":"89088d6","pr":746,"id":"astrill","name":"Astrill VPN","checked":true,"changes":[{"key":"infra.countries","from":"54","to":"53"}]},
     {"date":"2026-12-07","commit":"00584fa","pr":745,"id":"zoogvpn","name":"ZoogVPN","checked":true,"changes":[{"key":"transparency.canary","grade":"good"},{"key":"security.protocols","grade":"good"},{"key":"infra.servers"},{"key":"infra.countries","from":"82","to":"84"}]},
     {"date":"2026-12-07","commit":"02465c4","pr":744,"id":"vpnhouse","name":"VPNHouse","checked":true,"changes":[{"key":"identity.legal_entity","from":"Trusted Security Inc.","to":"TRSTD Security Inc."},{"key":"jurisdiction.hq"}]},
     {"date":"2026-12-07","commit":"8f5eb46","pr":743,"id":"vpn-ac","name":"VPN.ac","checked":true},
