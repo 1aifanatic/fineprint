@@ -1,6 +1,7 @@
 {
-  "commit": "3eb4bf3daee170be38fa36c8b3e3af79881b65de",
+  "commit": "ed10f5b953dd4dec263cfb329ef60b69d7eaf662",
   "entries": [
+    {"date":"2026-12-07","commit":"ed10f5b","pr":766,"id":"belkavpn","name":"BelkaVPN","checked":true},
     {"date":"2026-12-07","commit":"3eb4bf3","pr":765,"id":"anonine","name":"Anonine","checked":true},
     {"date":"2026-12-07","commit":"5508756","pr":764,"id":"1vpn","name":"1VPN","checked":true,"changes":[{"key":"security.dns","grade":"bad"},{"key":"infra.countries","from":"19","to":"35"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"d3a5058","pr":763,"id":"unblock-master","name":"Unblock Master VPN","checked":true,"changes":[{"key":"logging.timestamps","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"logging.bandwidth","from":"Unknown","to":"Aggregated only (claimed)","grade":"ok"},{"key":"logging.source_ip","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"clients.telemetry","from":"Opt-in","to":"Can't be turned off (claimed)","grade":"bad"},{"key":"ethics.misleading_claims","grade":"bad"}]},
