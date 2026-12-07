@@ -1,6 +1,7 @@
 {
-  "commit": "49e5fa8be28a57b974d2caa356ee315a04354070",
+  "commit": "8da1b39a7e99f16f7ff02e2851fdc933464229ad",
   "entries": [
+    {"date":"2026-12-07","commit":"8da1b39","pr":759,"id":"vpn-for-iphone","name":"VPN for iPhone","checked":true},
     {"date":"2026-12-07","commit":"49e5fa8","pr":758,"id":"le-vpn","name":"Le VPN","checked":true,"changes":[{"key":"security.post_quantum","from":"Not available","to":"Optional (claimed)","grade":"ok"},{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"1c4a7f9","pr":755,"id":"hidemy-name","name":"hidemy.name VPN","checked":true,"changes":[{"key":"infra.servers","from":"250","to":"246"},{"key":"infra.countries"},{"key":"clients.telemetry"},{"key":"clients.trackers","from":"Not checked","to":"7 (tested)","grade":"bad"}]},
     {"date":"2026-12-07","commit":"3ccec92","pr":757,"id":"relyvpn","name":"RelyVPN","checked":true,"changes":[{"key":"clients.trackers","grade":"good"}]},
