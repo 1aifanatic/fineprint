@@ -1,6 +1,8 @@
 {
-  "commit": "bc7faac7659048af5af1507b4166caaa09ffa7b6",
+  "commit": "d01a6e9d42e9ccd8fac8f22a863a07615f46f98a",
   "entries": [
+    {"date":"2026-12-07","commit":"d01a6e9","pr":736,"id":"safing-spn","name":"Safing SPN","checked":true},
+    {"date":"2026-12-07","commit":"4b37e32","pr":735,"id":"starvpn","name":"StarVPN","checked":true},
     {"date":"2026-12-07","commit":"bc7faac","pr":734,"id":"realvpn","name":"RealVPN","checked":true},
     {"date":"2026-12-07","commit":"6f3334c","pr":733,"id":"obscura-vpn","name":"Obscura VPN","checked":true,"changes":[{"key":"infra.servers","from":"361","to":"486"},{"key":"infra.countries","from":"28","to":"48"},{"key":"clients.trackers","grade":"good"}]},
     {"date":"2026-12-07","commit":"ba4505b","pr":732,"id":"lightxtreme-vpn","name":"LightXtreme VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
