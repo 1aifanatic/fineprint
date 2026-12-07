@@ -1,6 +1,8 @@
 {
-  "commit": "c193f6ae17dc3c779c13d4bb470244b4f29b22b9",
+  "commit": "3a5c650f55eaa7f045fb781f11afef2483e4cf7c",
   "entries": [
+    {"date":"2026-12-07","commit":"3a5c650","pr":721,"id":"tera-vpn","name":"Tera VPN","checked":true},
+    {"date":"2026-12-07","commit":"9e87432","pr":720,"id":"tegant-vpn","name":"Tegant VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"c193f6a","pr":719,"id":"stolitomson-vpn","name":"Stolitomson VPN","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"d04cd3b","pr":718,"id":"steganos-vpn","name":"Steganos VPN Online Shield","checked":true,"changes":[{"key":"identity.sister_brands"},{"key":"infra.servers"},{"key":"infra.countries","from":"44","to":"45"}]},
     {"date":"2026-12-07","commit":"0e2685f","pr":717,"id":"safeshell-vpn","name":"SafeShell VPN","checked":true,"changes":[{"key":"pricing.monthly"}]},
