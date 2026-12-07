@@ -1,6 +1,7 @@
 {
-  "commit": "0c0f1d545afc00ee098d6902cb3610c62e96c284",
+  "commit": "27604fa0a0d4ff3ff6ac57ef4c48fa1c906770ab",
   "entries": [
+    {"date":"2026-12-07","commit":"27604fa","pr":770,"id":"extremevpn","name":"ExtremeVPN","checked":true},
     {"date":"2026-12-07","commit":"0c0f1d5","pr":769,"id":"dotvpn","name":"DotVPN","checked":true,"changes":[{"key":"account.email","grade":"bad"},{"key":"security.protocols","grade":"bad"},{"key":"security.kill_switch"},{"key":"infra.countries"},{"key":"features.multihop","grade":"ok"},{"key":"features.split_tunnel"},{"key":"features.blocking"},{"key":"clients.open_source","grade":"bad"},{"key":"clients.telemetry","grade":"bad"},{"key":"pricing.monthly"},{"key":"pricing.free_tier"}]},
     {"date":"2026-12-07","commit":"4b1f2a1","pr":768,"id":"celo-vpn","name":"Celo VPN","checked":true},
     {"date":"2026-12-07","commit":"c9159f7","pr":767,"id":"browsec","name":"Browsec","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
