@@ -1,6 +1,7 @@
 {
-  "commit": "016452e5d54984899668f2ac9e5d03c76871ad4a",
+  "commit": "bfed19d65a23ee62e0b7ea05545a7cee26e50bbb",
   "entries": [
+    {"date":"2026-12-07","commit":"bfed19d","pr":751,"id":"curevpn","name":"CureVPN","checked":true},
     {"date":"2026-12-07","commit":"016452e","pr":750,"id":"cactusvpn","name":"CactusVPN","checked":true},
     {"date":"2026-12-07","commit":"9f07773","pr":749,"id":"bolehvpn","name":"BolehVPN","checked":true},
     {"date":"2026-12-07","commit":"d26d58b","pr":748,"id":"bens-vpn","name":"Ben's VPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"logging.traffic","grade":"good"},{"key":"logging.dns","grade":"good"},{"key":"logging.timestamps"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip"},{"key":"clients.telemetry","grade":"bad"},{"key":"pricing.refund_days","grade":"ok"}]},
