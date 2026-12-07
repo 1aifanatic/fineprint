@@ -1,6 +1,7 @@
 {
-  "commit": "2d8c88463d470cdc1f474b4313bdf4a1e6640624",
+  "commit": "ba4505bd54e0c98ecd764be8c13ad9305bcf0414",
   "entries": [
+    {"date":"2026-12-07","commit":"ba4505b","pr":732,"id":"lightxtreme-vpn","name":"LightXtreme VPN","checked":true,"changes":[{"key":"identity.sister_brands"}]},
     {"date":"2026-12-07","commit":"2d8c884","pr":731,"id":"hotvpn","name":"HotVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"logging.traffic"},{"key":"logging.dns"},{"key":"logging.timestamps","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"logging.bandwidth"},{"key":"logging.source_ip"},{"key":"clients.telemetry","from":"Unknown","to":"Can't be turned off (claimed)","grade":"bad"}]},
     {"date":"2026-12-07","commit":"d8760d0","pr":730,"id":"exir-vpn","name":"Exir VPN","checked":true},
     {"date":"2026-12-07","commit":"6bb0fde","pr":729,"id":"cometvpn","name":"CometVPN","checked":true},
