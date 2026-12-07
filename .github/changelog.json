@@ -1,6 +1,7 @@
 {
-  "commit": "bfed19d65a23ee62e0b7ea05545a7cee26e50bbb",
+  "commit": "b758ef6fd92e08708868fbe0dd57c96e0f3f38dc",
   "entries": [
+    {"date":"2026-12-07","commit":"b758ef6","pr":752,"id":"flyvpn","name":"FlyVPN","checked":true},
     {"date":"2026-12-07","commit":"bfed19d","pr":751,"id":"curevpn","name":"CureVPN","checked":true},
     {"date":"2026-12-07","commit":"016452e","pr":750,"id":"cactusvpn","name":"CactusVPN","checked":true},
     {"date":"2026-12-07","commit":"9f07773","pr":749,"id":"bolehvpn","name":"BolehVPN","checked":true},
