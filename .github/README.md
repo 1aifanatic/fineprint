@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/criteria-57-0969da?style=flat-square" alt="criteria: 57" />
 <img src="https://img.shields.io/badge/sources-6%2C112-8250df?style=flat-square" alt="sources: 6,112" />
 <img src="https://img.shields.io/badge/affiliate%20links-zero-cf222e?style=flat-square" alt="affiliate links: zero" />
-<img src="https://img.shields.io/badge/updated-2026--12--03-57606a?style=flat-square" alt="updated: 2026-12-03" />
+<img src="https://img.shields.io/badge/updated-2026--12--07-57606a?style=flat-square" alt="updated: 2026-12-07" />
 <!-- badges-end -->
 </p>
 
