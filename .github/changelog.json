@@ -1,6 +1,7 @@
 {
-  "commit": "697feae2bc55516b69832412bbf9f5b4fde956f9",
+  "commit": "e73d9774f86b06623c765a8d535a6287208387f5",
   "entries": [
+    {"date":"2026-12-07","commit":"e73d977","pr":727,"id":"betternet","name":"Betternet","checked":true,"changes":[{"key":"features.connections","grade":"good"},{"key":"pricing.free_tier"}]},
     {"date":"2026-12-07","commit":"697feae","pr":726,"id":"vanyavpn","name":"VanyaVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"jurisdiction.hq"},{"key":"logging.traffic","grade":"good"},{"key":"logging.dns","grade":"good"},{"key":"logging.timestamps"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip"},{"key":"account.email","grade":"ok"},{"key":"clients.telemetry","grade":"bad"},{"key":"pricing.renewal_increase"}]},
     {"date":"2026-12-07","commit":"ca5081a","pr":725,"id":"bebra-vpn","name":"Bebra VPN","checked":true,"changes":[{"key":"logging.traffic","grade":"good"},{"key":"logging.dns","grade":"good"},{"key":"logging.timestamps"},{"key":"logging.bandwidth","grade":"ok"},{"key":"logging.source_ip"},{"key":"clients.telemetry","grade":"bad"},{"key":"pricing.refund_days","grade":"ok"}]},
     {"date":"2026-12-07","commit":"4f0e40c","pr":724,"id":"amnezia-vpn","name":"Amnezia VPN","checked":true,"changes":[{"key":"infra.countries"},{"key":"pricing.best","from":"US$3.33/mo","to":"US$3.50/mo"},{"key":"pricing.refund_days","grade":"ok"}]},
