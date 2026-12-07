@@ -1,6 +1,8 @@
 {
-  "commit": "c6c5cd8c32db7ad334353af759a3a4d3fed7e829",
+  "commit": "da86c71dd08f990d1ff47b44d29ebb367116b977",
   "entries": [
+    {"date":"2026-12-07","commit":"da86c71","pr":740,"id":"blokk","name":"BLOKK","changes":[{"key":"identity.legal_entity"},{"key":"identity.sister_brands"},{"key":"clients.platforms"},{"key":"clients.telemetry"},{"key":"pricing.monthly"},{"key":"pricing.best"},{"key":"ethics.misleading_claims","grade":"bad"}]},
+    {"date":"2026-12-07","commit":"5487ee2","pr":739,"id":"vpn-fast-secure","name":"VPN · Fast & Secure","checked":true},
     {"date":"2026-12-07","commit":"c6c5cd8","pr":738,"id":"vp-net","name":"VP.NET","checked":true,"changes":[{"key":"infra.servers","from":"67","to":"92"},{"key":"infra.countries","from":"26","to":"32"},{"key":"pricing.best"}]},
     {"date":"2026-12-07","commit":"fbee309","pr":737,"id":"trust-zone","name":"Trust.Zone","checked":true,"changes":[{"key":"security.post_quantum","from":"Unknown","to":"Not available","grade":"bad"},{"key":"infra.servers","from":"172","to":"169"},{"key":"infra.countries"}]},
     {"date":"2026-12-07","commit":"d01a6e9","pr":736,"id":"safing-spn","name":"Safing SPN","checked":true},
