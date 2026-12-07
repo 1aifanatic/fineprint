@@ -1,6 +1,7 @@
 {
-  "commit": "d8760d03ceaa15b089722e614de7c6c5053b7f10",
+  "commit": "2d8c88463d470cdc1f474b4313bdf4a1e6640624",
   "entries": [
+    {"date":"2026-12-07","commit":"2d8c884","pr":731,"id":"hotvpn","name":"HotVPN","checked":true,"changes":[{"key":"identity.legal_entity"},{"key":"logging.traffic"},{"key":"logging.dns"},{"key":"logging.timestamps","from":"Unknown","to":"Logged (claimed)","grade":"bad"},{"key":"logging.bandwidth"},{"key":"logging.source_ip"},{"key":"clients.telemetry","from":"Unknown","to":"Can't be turned off (claimed)","grade":"bad"}]},
     {"date":"2026-12-07","commit":"d8760d0","pr":730,"id":"exir-vpn","name":"Exir VPN","checked":true},
     {"date":"2026-12-07","commit":"6bb0fde","pr":729,"id":"cometvpn","name":"CometVPN","checked":true},
     {"date":"2026-12-07","commit":"f482470","pr":728,"id":"blokk","name":"BLOKK","checked":true,"changes":[{"key":"identity.website"},{"key":"identity.legal_entity"},{"key":"identity.acquisitions"},{"key":"account.email","grade":"good"},{"key":"security.protocols","grade":"good"},{"key":"security.post_quantum","grade":"bad"},{"key":"infra.hosting"},{"key":"infra.virtual_locations","grade":"ok"},{"key":"infra.servers"},{"key":"infra.countries","from":"Unknown","to":"67"},{"key":"features.blocking"},{"key":"clients.platforms"},{"key":"clients.trackers","grade":"bad"},{"key":"pricing.monthly","from":"US$4.99/mo","to":"£4.99/mo"},{"key":"pricing.best","from":"US$2.50/mo","to":"£2.50/mo"},{"key":"pricing.renewal_increase","grade":"good"},{"key":"pricing.free_tier"}]},
