@@ -1,6 +1,7 @@
 {
-  "commit": "ed10f5b953dd4dec263cfb329ef60b69d7eaf662",
+  "commit": "c9159f7c6022c4d5397e4d775c1061bf2a811bd7",
   "entries": [
+    {"date":"2026-12-07","commit":"c9159f7","pr":767,"id":"browsec","name":"Browsec","checked":true,"changes":[{"key":"clients.trackers","grade":"bad"}]},
     {"date":"2026-12-07","commit":"ed10f5b","pr":766,"id":"belkavpn","name":"BelkaVPN","checked":true},
     {"date":"2026-12-07","commit":"3eb4bf3","pr":765,"id":"anonine","name":"Anonine","checked":true},
     {"date":"2026-12-07","commit":"5508756","pr":764,"id":"1vpn","name":"1VPN","checked":true,"changes":[{"key":"security.dns","grade":"bad"},{"key":"infra.countries","from":"19","to":"35"},{"key":"clients.trackers","grade":"bad"}]},
